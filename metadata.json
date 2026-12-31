@@ -1,0 +1,6 @@
+{
+  "name": "2M Bites Investor Dashboard",
+  "description": "Private mobile-first investor and owner dashboard for 2M Bites kiosk in Nairobi. Track shares, monthly profit and loss, loss carryforwards, and M-Pesa payouts in KSh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
